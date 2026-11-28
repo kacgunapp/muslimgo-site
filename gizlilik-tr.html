@@ -27,16 +27,16 @@
 <main>
 <p class="ust"><a href="gizlilik-en.html" lang="en">English</a> · <a href="kosullar-tr.html">Kullanım Koşulları</a></p>
 <h1>MuslimGo Gizlilik Politikası</h1>
-<p class="ust">Yürürlük tarihi: 14 Kasım 2026</p>
+<p class="ust">Yürürlük tarihi: 29 Kasım 2026</p>
 
 <h2 id="ozet">1. Özet</h2>
 <ul>
-  <li>Hesap açman gerekmez. Ad, e-posta, telefon ya da şifre istemeyiz.</li>
+  <li>Hesap açman gerekmez. Ad, telefon ya da şifre istemeyiz. E-posta adresini yalnız istersen ve açık rızanla, haber almak için bırakabilirsin; istediğin an silebilirsin (Bölüm 4a).</li>
   <li>Konum (GPS, Wi-Fi, IP'den konum), kişiler, fotoğraf, mikrofon ve reklam kimliği (IDFA) toplamayız.</li>
   <li>Reklam SDK'sı ve izleyici yok. Verini satmayız. Seni uygulamalar ve siteler arasında izlemeyiz; bu yüzden izleme izni (ATT) istemeyiz.</li>
   <li>İlerlemen ve ayarların cihazında durur.</li>
-  <li>Lig ve Arkadaşlar için sunucu bağlantısı (Supabase, Avrupa Birliği) isteğe bağlıdır ve bu politikanın yürürlük tarihinde uygulamada kapalıdır. Kapalıyken sunucuya hiçbir veri gitmez. Açık olduğu bir sürümde bu ekranları açarsan takma adın ve ilerleme yedeğin anonim bir hesapla gider; bu veriyi istediğin an silebilirsin (Bölüm 4).</li>
-  <li>Kimliksiz kullanım istatistiği (PostHog, Avrupa Birliği) yalnız Lig ve Arkadaşlar'daki birkaç işlemi sayar; bu yüzden sunucu bağlantısı kapalıyken hiçbir olay gönderilmez. Uygulama sürümünde etkinse varsayılan olarak açıktır; Arkadaşlar → Gizlilik'ten kapatabilirsin (Bölüm 5).</li>
+  <li>Lig ve Arkadaşlar için sunucu bağlantısı (Supabase, Avrupa Birliği) isteğe bağlıdır ve bu sürümde açıktır (Bölüm 4). Kapalı olduğu bir sürümde sunucuya hiçbir veri gitmez. Bu ekranları açarsan takma adın ve ilerleme yedeğin anonim bir hesapla gider; bu veriyi istediğin an silebilirsin (Bölüm 4).</li>
+  <li>Kimliksiz kullanım istatistiği (PostHog, Avrupa Birliği) yalnız Lig ve Arkadaşlar'daki birkaç işlemi sayar; bu yüzden sunucu bağlantısı kapalıyken hiçbir olay gönderilmez. Varsayılan olarak kapalıdır; Arkadaşlar → Gizlilik'ten açabilir ya da kapatabilirsin (Bölüm 5).</li>
   <li>Uygulama içi satın alma açık olduğunda ödemeyi Apple işler. Satın almayı doğrulamak için RevenueCat kullanılır (Bölüm 6).</li>
 </ul>
 
@@ -57,23 +57,32 @@
 <p>Hatırlatmaları açarsan iOS bildirim izni istenir. Bildirimler cihazında planlanır ve gösterilir. Sunucudan bildirim (push) göndermeyiz ve bildirim belirteci almayız. Sessiz saatler ve namaz vakitleri de cihazında hesaplanır.</p>
 
 <h2 id="sunucu">4. Lig ve Arkadaşlar: isteğe bağlı anonim hesap (Supabase)</h2>
-<p><strong>Bağlantı durumu:</strong> Bu politikanın yürürlük tarihinde sunucu bağlantısı uygulamada kapalıdır. Bu durumda Lig ve Arkadaşlar ekranı sunucunun kapalı olduğunu gösterir, anonim hesap oluşturulmaz ve bu bölümdeki verilerin hiçbiri gönderilmez. Bu bölümün geri kalanı yalnız bağlantının açık olduğu bir sürümde geçerlidir.</p>
+<p><strong>Bağlantı durumu:</strong> Bu sürümde sunucu bağlantısı açıktır (Supabase, Avrupa Birliği, Frankfurt). Lig ya da Arkadaşlar'ı hiç açmaz ve e-posta bırakmazsan sunucuda verin oluşmaz.</p>
 <p>Lig ya da Arkadaşlar ekranını ilk açtığında Supabase'de rastgele bir kimlikle anonim bir hesap oluşturulur. Bu hesapta e-posta, telefon ya da şifre yoktur. Bu ekranları hiç açmazsan sunucuda verin oluşmaz.</p>
 <p>Bu hesapla şu veriler sunucuya gider:</p>
 <ul>
-  <li>Takma adın (2–20 karakter, yalnız sen yazarsan) ve rastgele üretilen arkadaş kodun.</li>
+  <li>Takma adın (2–20 karakter, yalnız sen yazarsan), seçtiğin avatar (12 hazır çizimden biri; seçmezsen rastgele atanır) ve rastgele üretilen arkadaş kodun.</li>
   <li>İlerleme yedeğin: XP, ders yaptığın günler, tamamlanan ders kimlikleri. Haftalık lig XP'sini ve arkadaş serisini hesaplamak ve cihazındaki ilerlemeyle birleştirmek için kullanılır.</li>
   <li>Lig üyeliğin: hangi hafta hangi gruptasın ve o haftanın başındaki XP'n.</li>
   <li>Arkadaşlıkların: iki anonim kimlik ve isteğin durumu (bekliyor ya da kabul).</li>
   <li>Arkadaş serisini hesaplamak için o günün tarihi gönderilir; bu tarih saklanmaz.</li>
 </ul>
-<p><strong>Kim görür:</strong> Takma adını yalnız arkadaşların, lig grubundakiler ve arkadaşlık isteğinin tarafları görür. Lig grubundakiler o haftaki XP'ni görür. Arkadaşların, ikinizin aynı günlerde ders yaptığı ardışık günlerden hesaplanan ortak seriyi görür. Arkadaş kodunla arama yapan kişi profilini göremez; yalnız isteğin gönderilip gönderilmediğini öğrenir. Herkes yalnız kendi yedeğini görebilir.</p>
+<p><strong>Kim görür:</strong> Takma adını ve avatarını yalnız arkadaşların, lig grubundakiler ve arkadaşlık isteğinin tarafları görür. Arkadaş kodunu yalnız sen görürsün; kodu paylaştığın kişi onu bilir. Lig grubundakiler o haftaki XP'ni görür. Arkadaşların, ikinizin aynı günlerde ders yaptığı ardışık günlerden hesaplanan ortak seriyi görür. Arkadaş kodunla arama yapan kişi profilini göremez; yalnız isteğin gönderilip gönderilmediğini öğrenir. Herkes yalnız kendi yedeğini görebilir.</p>
 <p><strong>Nerede:</strong> Supabase, Avrupa Birliği bölgesi. Bağlantı sırasında IP adresin teknik olarak Supabase'e ulaşır ve hizmetin güvenlik kayıtlarında tutulabilir.</p>
 <p><strong>Ne kadar süre:</strong> Sen silene kadar.</p>
+<p><strong>Takma adlar:</strong> Uygunsuz söz içeren takma adlar kaydedilmez. Lig ve arkadaş listesinde gördüğün bir takma adı bildirebilirsin; kimin bildirdiği karşı tarafa gösterilmez. Birkaç ayrı bildirimde ad kendiliğinden nötr bir ada döner ("Güvercin" ve rastgele 4 rakam); o hesap 7 gün yeni ad seçemez ve bildirilen ada geri dönemez. Bildirim kaydında bildirenin ve bildirilenin anonim kimliği, ad ve neden tutulur; hesaplardan biri silinince kayıt da silinir.</p>
+<p><strong>Engelleme:</strong> Lig ya da arkadaş listesinde gördüğün birini engelleyebilirsin. Engelleme kaydında iki anonim kimlik, engelleme anında görünen takma ad ve zaman tutulur. Engeli kaldırınca ya da hesaplardan biri silinince kayıt silinir.</p>
+<p><strong>Kötüye kullanım sınırı:</strong> Takma ad değiştirme, arkadaşlık isteği, bildirim, engelleme ve e-posta işlemlerinin sıklığını sınırlamak için anonim kimliğin, işlemin türü ve zamanı kaydedilir. 2 günden eski kayıtlar bir sonraki işleminde silinir; hesabını silince hepsi silinir.</p>
 <p><strong>Silme:</strong> Arkadaşlar → Gizlilik → "Sunucudaki verimi sil", anonim hesabını ve ona bağlı tüm sunucu verisini (takma ad, arkadaş kodu, yedek, lig üyeliği, arkadaşlıklar) siler. Cihazındaki ilerleme kalır. Uygulamayı bunu yapmadan sildiysen bize arkadaş kodunu ya da takma adını yaz; kaydı sileriz.</p>
 
+<h2 id="eposta">4a. İsteğe bağlı e-posta (haberler ve kampanyalar)</h2>
+<p>İlk açılışta, güvercinine isim verdikten sonra e-posta adresini bırakmak isteyip istemediğini sorarız. Bu adım isteğe bağlıdır: "Atla" ile "Kaydet" yan yana ve aynı ağırlıktadır. Rıza kutusu önceden işaretli değildir; kutuyu işaretlemeden adres kaydedilmez. Yaşını sormayız; çocuğun için kuruyorsan kendi e-posta adresini yazabilirsin.</p>
+<p><strong>Ne saklanır:</strong> e-posta adresin, rızayı verdiğin zaman, onayladığın rıza metninin sürümü ve anonim hesap kimliğin. Adres Supabase'de (Avrupa Birliği, Frankfurt) ayrı bir tabloda durur. Uygulama adresi yalnız kayıt işleviyle ekleyebilir; adresi okuyamaz ve değiştiremez. Rıza zamanı sunucu saatiyle kaydedilir. Bir hesap en çok 2 adres kaydedebilir. Adresin sana ait olduğu bir onay bağlantısıyla doğrulanmadan bu adrese e-posta gönderilmez. Bağlantı yokken adres cihazında bekler, bağlantı gelince gönderilir ve cihazdan silinir.</p>
+<p><strong>Ne için:</strong> yalnız MuslimGo'nun yeni dersleri, özellikleri ve kampanyaları hakkında bizden gelecek e-postalar için. Adresini satmayız, kiralamayız, reklam ağlarıyla paylaşmayız. Hukuki dayanak açık rızandır.</p>
+<p><strong>Geri çekme ve silme:</strong> Ayarlar → Pazarlama e-postası → "Rızamı geri çek ve adresimi sil" adresini sunucudan siler. Bağlantı yoksa silme cihazında bekler ve bağlantı gelince uygulanır. "Sunucudaki verimi sil" de adresini siler. Bize yazarak da silinmesini isteyebilirsin.</p>
+
 <h2 id="istatistik">5. Kimliksiz kullanım istatistiği (PostHog)</h2>
-<p>Lig ve arkadaş özelliklerinin nasıl kullanıldığını anlamak için birkaç işlemin adsız sayımı gönderilir. Bu yalnız uygulama sürümünde PostHog bağlantısı etkinse çalışır; etkin değilse hiçbir olay gönderilmez ve aşağıdaki anahtar görünmez. Etkinse varsayılan olarak açıktır. Arkadaşlar → Gizlilik → "Kimliksiz kullanım istatistiği" anahtarıyla kapatabilirsin. Kapatınca cihazındaki kurulum kimliği silinir ve yeni olay gönderilmez. Yeniden açarsan yeni bir kimlik üretilir.</p>
+<p>Lig ve arkadaş özelliklerinin nasıl kullanıldığını anlamak için birkaç işlemin adsız sayımı gönderilir. Bu yalnız uygulama sürümünde PostHog bağlantısı etkinse çalışır; etkin değilse hiçbir olay gönderilmez ve aşağıdaki anahtar görünmez. Varsayılan olarak kapalıdır; sen açmadıkça hiçbir olay gönderilmez. Arkadaşlar → Gizlilik → "Kimliksiz kullanım istatistiği" anahtarıyla açabilir ya da kapatabilirsin. Kapatınca cihazındaki kurulum kimliği silinir ve yeni olay gönderilmez. Yeniden açarsan yeni bir kimlik üretilir.</p>
 <p>Olayların hepsi Lig ve Arkadaşlar'daki sunucu işlemlerinden sonra oluşur: lig tablosu yüklendiğinde, takma adın kaydedildiğinde, arkadaşlık isteği gönderildiğinde ya da kabul edildiğinde. Sunucu bağlantısı kapalıyken (Bölüm 4) hiçbir olay oluşmaz ve PostHog'a istek gitmez.</p>
 <p><strong>Ne gider:</strong></p>
 <ul>
@@ -94,14 +103,22 @@
   <li>Satın alma kayıtları Apple'da ve RevenueCat'te kendi gizlilik politikalarına göre tutulur. Aboneliğini App Store ayarlarından yönetir ve iptal edersin.</li>
 </ul>
 
+<h2 id="cokme">6a. Çökme ve hata raporları (Sentry)</h2>
+<p>Uygulamanın çökmesini ve satın alma hatalarını düzeltebilmek için çökme raporu gönderilir. Bu yalnız uygulama sürümünde Sentry bağlantısı etkinse çalışır; etkin değilse hiçbir rapor gönderilmez. Rapora şunlar girer: hatanın türü ve kod konumu, uygulama sürümü, iPhone modeli ve iOS sürümü; satın alma ya da geri yükleme hatasında yalnız hata kodu ve ürün kimliği (ör. aylık abonelik).</p>
+<p>Rapora kullanıcı kimliği, IP adresi, cihaz adı, e-posta, takma ad, verdiğin cevaplar, yazdığın metinler, ekran görüntüsü ya da ekran kaydı eklenmez. Rapor seninle ya da başka bir kimlikle bağlanmaz ve seni izlemek için kullanılmaz. Oturum kaydı, dokunma takibi ve performans ölçümü kapalıdır.</p>
+<p><strong>Kim:</strong> Functional Software, Inc. (Sentry, ABD). <strong>Ne kadar süre:</strong> en çok 90 gün (Sentry'nin saklama süresi); süresi dolan raporlar Sentry'de silinir.</p>
+
+<h2 id="ota">6b. Uygulama güncellemeleri (Expo)</h2>
+<p>Uygulama açılışta yeni bir yazılım güncellemesi olup olmadığını Expo (650 Industries, Inc., ABD; u.expo.dev) sunucusuna sorar. Bu istekte yalnız platform (iOS), uygulamanın çalışma sürümü, güncelleme kanalı ve kurulu güncellemenin kimliği gider; bağlantı sırasında IP adresin sunucuya ulaşır. Kişisel veri, hesap ya da kullanım bilgisi gönderilmez ve bu istekler seni izlemek için kullanılmaz.</p>
+
 <h2 id="paylasim">7. Paylaşım</h2>
-<p>Ayarlar'daki "Verini dışa aktar", ilerlemeni ve ayarlarını metin olarak iOS paylaşım menüsüyle açar. Nereye gönderileceğine sen karar verirsin. Bunun dışında verini kimseyle paylaşmayız, satmayız ya da kiralamayız. Yalnız bu politikada adı geçen hizmet sağlayıcılar (Supabase, PostHog, RevenueCat, Apple) hizmeti çalıştırmak için veri işler.</p>
+<p>Ayarlar'daki "Verini dışa aktar", ilerlemeni ve ayarlarını metin olarak iOS paylaşım menüsüyle açar. Nereye gönderileceğine sen karar verirsin. Bunun dışında verini kimseyle paylaşmayız, satmayız ya da kiralamayız. Yalnız bu politikada adı geçen hizmet sağlayıcılar (Supabase, PostHog, RevenueCat, Sentry, Expo, Apple) hizmeti çalıştırmak için veri işler.</p>
 
 <h2 id="toplanmayan">8. Toplamadıklarımız</h2>
-<p>Ad-soyad (isteğe bağlı takma ad dışında), e-posta, telefon, adres, konum (GPS, Wi-Fi, Bluetooth, IP'den konum), kişiler, fotoğraf ve kamera, mikrofon ve ses kaydı, sağlık verisi, reklam kimliği (IDFA), tarama geçmişi, çökme raporu. Uygulamada reklam, izleyici ve çökme raporlama SDK'sı yoktur.</p>
+<p>Ad-soyad (isteğe bağlı takma ad dışında), e-posta (Bölüm 4a'daki isteğe bağlı adım dışında), telefon, adres, konum (GPS, Wi-Fi, Bluetooth, IP'den konum), kişiler, fotoğraf ve kamera, mikrofon ve ses kaydı, sağlık verisi, reklam kimliği (IDFA), tarama geçmişi. Uygulamada reklam ve izleyici SDK'sı yoktur. Çökme raporu yalnız Bölüm 6a'daki koşulla gönderilir.</p>
 
 <h2 id="aktarim">9. Yurt dışına aktarım</h2>
-<p>Supabase ve PostHog verisi Avrupa Birliği'nde işlenir. Satın almalar açıkken RevenueCat verisi Amerika Birleşik Devletleri'nde işlenir. Apple, ödemeyi kendi altyapısında işler.</p>
+<p>Supabase ve PostHog verisi Avrupa Birliği'nde işlenir. Satın almalar açıkken RevenueCat verisi, çökme raporları açıkken Sentry verisi Amerika Birleşik Devletleri'nde işlenir. Apple, ödemeyi kendi altyapısında işler.</p>
 
 <h2 id="haklar">10. Hukuki dayanak ve hakların (KVKK ve GDPR)</h2>
 <p>Yedek, lig ve satın alma doğrulaması, istediğin özelliği sunmak için gereklidir. Kimliksiz istatistik ise uygulamayı geliştirmeye yönelik meşru menfaatimize dayanır ve istediğin an kapatabilirsin. Verine erişme, düzeltilmesini ya da silinmesini isteme ve işlenmesine itiraz etme hakların vardır. Cihazındaki veri zaten sende. Sunucudaki veriyi uygulamadan silebilir ya da bize yazabilirsin; e-postayla gelen taleplere en geç 30 gün içinde yanıt veririz. Kimliksiz olaylar bir kişiye bağlanamadığı için kişiye göre çıkarılamaz. Ayrıca bulunduğun ülkenin veri koruma otoritesine başvurabilirsin.</p>
@@ -111,12 +128,16 @@
   <tr><th>Veri</th><th>Süre</th></tr>
   <tr><td>Cihazındaki veriler</td><td>Uygulamayı silene kadar. Aile işaretleri 56 gün; satın alma aktarım bayrağı 7 gün.</td></tr>
   <tr><td>Supabase'deki anonim hesap ve verileri</td><td>Sen silene kadar.</td></tr>
+  <tr><td>Engelleme kaydı</td><td>Engeli kaldırana ya da hesaplardan biri silinene kadar.</td></tr>
+  <tr><td>Kötüye kullanım sınırı kaydı (kimlik, işlem türü, zaman)</td><td>2 gün (bir sonraki işleminde silinir) ya da hesabını silene kadar.</td></tr>
+  <tr><td>Pazarlama e-postası (adres, rıza zamanı, rıza metni sürümü)</td><td>Rızanı geri çekene ya da sunucudaki verini silene kadar.</td></tr>
   <tr><td>Kimliksiz olaylar (PostHog)</td><td>1 yıl; süresi dolan olaylar PostHog'un düzenli temizliğinde silinir. Kurulum kimliği, istatistiği kapatınca cihazdan silinir.</td></tr>
   <tr><td>Satın alma kayıtları (Apple, RevenueCat)</td><td>Apple'ın ve RevenueCat'in politikalarına göre.</td></tr>
+  <tr><td>Çökme ve hata raporları (Sentry)</td><td>En çok 90 gün.</td></tr>
 </table>
 
 <h2 id="cocuklar">12. Çocuklar</h2>
-<p>Ad, e-posta ya da telefon istemediğimiz için çocuklardan bilerek kişisel bilgi toplamayız. Lig ve Arkadaşlar'daki takma ad isteğe bağlıdır. 13 yaşından küçük çocukların bu özellikleri ebeveyn gözetiminde kullanmasını öneririz. Çocuğunun sunucuda verisi olduğunu düşünüyorsan bize yaz; sileriz.</p>
+<p>Ad ya da telefon istemeyiz; e-posta adımı isteğe bağlıdır ve yaş sormaz. Çocuklardan bilerek kişisel bilgi toplamayız; çocuğun için kuruyorsan e-posta adımında kendi adresini yazmanı isteriz. Lig ve Arkadaşlar'daki takma ad isteğe bağlıdır. 13 yaşından küçük çocukların bu özellikleri ebeveyn gözetiminde kullanmasını öneririz. Çocuğunun sunucuda verisi olduğunu düşünüyorsan bize yaz; sileriz.</p>
 
 <h2 id="sayfa">13. Bu sayfa</h2>
 <p>Bu sayfa GitHub Pages'ta yayımlanır. Sayfayı açtığında GitHub, kendi politikasına göre teknik bağlantı kayıtları tutabilir.</p>
@@ -143,9 +164,13 @@
   <tr><td>Cihaz</td><td><code>muslimgo.analitik.v1</code></td><td>İstatistik açık/kapalı, kurulum kimliği, ilk ve son etkin gün</td></tr>
   <tr><td>Cihaz</td><td><code>muslimgo.oturum.v1</code></td><td>Supabase oturum belirteçleri ve anonim kullanıcı kimliği</td></tr>
   <tr><td>Supabase</td><td><code>auth.users</code></td><td>Anonim kullanıcı kimliği (e-posta ve telefon yok)</td></tr>
-  <tr><td>Supabase</td><td><code>profil</code></td><td><code>takma_ad</code>, <code>arkadas_kodu</code>, <code>olusturma</code></td></tr>
+  <tr><td>Supabase</td><td><code>profil</code></td><td><code>takma_ad</code>, <code>avatar</code>, <code>arkadas_kodu</code> (yalnız sahibi okur), <code>ad_kilit_bitis</code>, <code>olusturma</code></td></tr>
   <tr><td>Supabase</td><td><code>ilerleme_yedek</code></td><td><code>xp</code>, <code>ders_gunleri</code>, <code>tamamlanan_dersler</code>, <code>guncelleme</code></td></tr>
   <tr><td>Supabase</td><td><code>lig_grubu</code>, <code>lig_uyelik</code></td><td><code>hafta</code>, <code>kademe</code>, <code>grup_id</code>, <code>baslangic_xp</code>, <code>katilma</code></td></tr>
+  <tr><td>Supabase</td><td><code>pazarlama_eposta</code></td><td><code>eposta</code>, <code>riza_zamani</code>, <code>riza_metni_surumu</code>, <code>kullanici_id</code>, <code>silme_ozeti</code>, <code>dogrulama_zamani</code>, <code>olusturma</code> (uygulama yalnız kayıt işleviyle ekler)</td></tr>
+  <tr><td>Supabase</td><td><code>engelleme</code></td><td><code>engelleyen</code>, <code>engellenen</code>, <code>takma_ad</code>, <code>olusturma</code></td></tr>
+  <tr><td>Supabase</td><td><code>hiz_kaydi</code></td><td><code>kullanici_id</code>, <code>eylem</code>, <code>zaman</code> (uygulama okuyamaz; 2 gün)</td></tr>
+  <tr><td>Supabase</td><td><code>takma_ad_bildirimi</code></td><td><code>bildiren</code>, <code>hedef</code>, <code>takma_ad</code>, <code>neden</code>, <code>olusturma</code> (uygulama okuyamaz)</td></tr>
   <tr><td>Supabase</td><td><code>arkadaslik</code></td><td><code>isteyen</code>, <code>alan</code>, <code>durum</code>, <code>olusturma</code></td></tr>
   <tr><td>Supabase (saklanmaz)</td><td><code>p_bugun</code></td><td>Arkadaş serisi için o günün tarihi</td></tr>
   <tr><td>PostHog</td><td><code>distinct_id</code>, <code>timestamp</code>, <code>app</code>, <code>$lib</code></td><td>Kurulum kimliği, olay zamanı, uygulama etiketi, gönderen</td></tr>
