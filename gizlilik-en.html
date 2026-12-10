@@ -27,7 +27,7 @@
 <main>
 <p class="ust"><a href="gizlilik-tr.html" lang="tr">Türkçe</a> · <a href="kosullar-en.html">Terms of Use</a></p>
 <h1>MuslimGo Privacy Policy</h1>
-<p class="ust">Effective date: 29 November 2026 · The app's interface is available in several languages; these legal pages are published in Turkish and English. Screen labels from the Turkish interface are given in parentheses.</p>
+<p class="ust">Effective date: 10 December 2026 · The app's interface is available in several languages; these legal pages are published in Turkish and English. Screen labels from the Turkish interface are given in parentheses.</p>
 
 <h2 id="ozet">1. Summary</h2>
 <ul>
@@ -36,7 +36,7 @@
   <li>There are no advertising SDKs and no trackers. We do not sell your data. We do not track you across apps or websites, so we never ask for tracking permission (ATT).</li>
   <li>Your progress and settings stay on your device.</li>
   <li>The server connection for Leagues (Lig) and Friends (Arkadaşlar) (Supabase, European Union) is optional and is on in this version (section 4). In a version where it is off, no data goes to a server. Opening these screens sends your nickname and a progress backup under an anonymous account; you can delete this data at any time (section 4).</li>
-  <li>Anonymous usage statistics (PostHog, European Union) only count a few actions in Leagues and Friends, so no events are sent while the server connection is off. They are off by default; you can turn them on or off in Friends (Arkadaşlar) → Privacy (Gizlilik) (section 5).</li>
+  <li>Anonymous usage statistics (PostHog, European Union) run only if you allow them. You are asked on first launch; if you choose "Not now", no event is sent. You can change your decision anytime in Settings (Ayarlar) → Privacy (Gizlilik) (section 5).</li>
   <li>When in-app purchases are available, Apple processes the payment and RevenueCat is used to verify purchases (section 6).</li>
 </ul>
 
@@ -49,7 +49,7 @@
   <li>Sound, haptics and reduced-motion preferences; celebrations you have already seen.</li>
   <li>Hearts, in-app coins, streak freezes and double-XP status; letter workshop progress.</li>
   <li>Family plan: the names you type (up to 6 people), the shared goal and the "who studied today" marks. These never leave your device; marks older than 56 days are deleted.</li>
-  <li>Technical records: scheduled notifications, a cache of your subscription status, your anonymous-statistics setting and installation ID, and your server session token (only if you opened Leagues or Friends).</li>
+  <li>Technical records: scheduled notifications, a cache of your subscription status, your statistics decision, your install ID if you allowed, the day you last opened the app, and your server session token (only if you opened Leagues or Friends).</li>
 </ul>
 <p>Deleting the app deletes this data. If iPhone backup is on, this data may be included in Apple's device backup (iCloud or computer). That backup is under Apple's and your control; we cannot see it.</p>
 
@@ -82,16 +82,21 @@
 <p><strong>Withdrawal and deletion:</strong> Settings (Ayarlar) → Marketing email (Pazarlama e-postası) → "Withdraw my consent and delete my address" deletes your address from the server. Without a connection the deletion waits on your device and is applied when you are back online. "Delete my data on the server" also deletes it. You can also email us to have it deleted.</p>
 
 <h2 id="istatistik">5. Anonymous usage statistics (PostHog)</h2>
-<p>To understand how the league and friend features are used, anonymous counts of a few actions are sent. This works only if the PostHog connection is enabled in the app version; if it is not, no events are sent and the switch below is not shown. It is off by default; no events are sent unless you turn it on. You can turn it on or off with the "Anonymous usage statistics" ("Kimliksiz kullanım istatistiği") switch in Friends (Arkadaşlar) → Privacy (Gizlilik). When you turn it off, the installation ID on your device is deleted and no new events are sent. If you turn it back on, a new ID is created.</p>
-<p>All events happen only after a server action in Leagues or Friends: when the league table loads, when your nickname is saved, or when a friend request is sent or accepted. While the server connection is off (section 4), no events are created and no request goes to PostHog.</p>
-<p><strong>What is sent:</strong></p>
+<p>We would like to keep anonymous counts to understand which screens and features of MuslimGo are used and to improve the app accordingly. Because MuslimGo is an app for religious learning, we do this only with your <strong>explicit consent</strong>.</p>
+<p><strong>How we ask:</strong> On first install, a single screen appears at the start of the introduction. It states what is collected and what is not; the "Allow" and "Not now" buttons are the same size, stacked, and neither is preselected. If you installed the app before this screen existed, the same screen is shown to you once. If you close it without choosing, you are treated as not having allowed.</p>
+<p><strong>If you don't allow:</strong> No event is sent, no request goes to PostHog, and no install ID is created. No feature of the app is restricted.</p>
+<p><strong>Before you decide:</strong> The introduction steps before the consent screen (how many steps were passed, how many were skipped, total time) are counted only on your device. If you allow, these numbers are sent as one summary event; if you don't, they are deleted from your device.</p>
+<p><strong>What is sent if you allow:</strong></p>
 <ul>
-  <li>The event name and time. The only events sent are: league table opened, nickname saved, friend request sent, friend request accepted.</li>
-  <li>A random installation ID. It is not linked to an account, to your device identifier or to your Supabase ID.</li>
-  <li>Only these details: the number of people in the league group and the result of a friend request. Your lesson progress, XP and answers are not sent.</li>
+  <li>The name and time of the event. Event types: the app being opened and being active that day; the name of the screen opened (screen names come from a fixed list and never contain lesson text or anything you typed); introduction steps (step name, duration, forward/back/skip); lessons, practice and games starting and finishing (lesson ID, number of correct/incorrect answers, duration); streak, level and achievements; hearts, shop and gem actions (product ID and amount); viewing the subscription screen and purchase steps (plan ID and result); the result of the notification permission step in the introduction; counts of league and friend actions.</li>
+  <li>A random install ID. It is not linked to your account, your Apple ID, your device ID, or your Supabase or RevenueCat ID.</li>
+  <li>The app name and environment (release / test).</li>
 </ul>
-<p>Religious texts, your answers and anything you type are never sent. No IP address is added to events, location lookup is disabled and no person profile is created. When you connect, your IP address technically reaches PostHog; IP anonymisation is turned on in MuslimGo's PostHog project, so it is not stored with events. There is no automatic screen capture, session recording or tap tracking.</p>
-<p><strong>Where:</strong> PostHog's European Union cloud (Frankfurt). <strong>How long:</strong> 1 year (the retention period of the free PostHog plan we use). PostHog deletes expired events in its regular clean-ups, not immediately. Because events cannot be linked to a person, they cannot be removed one by one.</p>
+<p><strong>What is not sent:</strong> Your name, the name you gave your pigeon, your nickname, your email address, your country, your school of thought, your goal, the text you type, the content of your answers, the text of any verse or supplication you read, your location, your contacts, your advertising identifier (IDFA). No IP address is attached to events, location is not derived from IP, and no person profile is created. Your IP address technically reaches PostHog during the connection; IP storage is disabled in the PostHog project.</p>
+<p><strong>What we don't use:</strong> No session recording (screen recording). No autocapture and no touch tracking. No advertising SDK and no cross-app tracking; therefore no tracking permission (ATT) prompt. The data is not used for advertising, not sold and not rented.</p>
+<p><strong>Withdrawing consent:</strong> Turn off Settings (Ayarlar) → Privacy (Gizlilik) → "Anonymous usage statistics" ("Kimliksiz kullanım istatistiği"); the same switch is also in Friends (Arkadaşlar) → Privacy (Gizlilik). Sending stops the moment you turn it off; events waiting on your device and the install ID are deleted. If you turn it on again, a new ID is created; it is not linked to earlier counts.</p>
+<p><strong>Where and for how long:</strong> PostHog's European Union cloud (Frankfurt). Events are kept for the PostHog project's retention period (1 year on the free plan). Because events cannot be linked to a person, they cannot be picked out individually; once you withdraw consent, no new data is created.</p>
+<p><strong>Legal basis:</strong> Your explicit consent (GDPR Art. 6(1)(a); Turkish KVKK Art. 5/1 and Art. 6). Not consenting, or withdrawing consent, does not affect the service.</p>
 
 <h2 id="satin-alma">6. Purchases (Apple and RevenueCat)</h2>
 <p>This applies when in-app purchases (subscriptions and coin packs) are available. From this policy's effective date, purchases are available in the App Store version of the app. In a version where purchases are off, RevenueCat is never started and makes no network requests.</p>
@@ -121,7 +126,7 @@
 <p>Supabase and PostHog data is processed in the European Union. When purchases are available, RevenueCat data, and when crash reporting is enabled, Sentry data, is processed in the United States. Apple processes payments on its own infrastructure.</p>
 
 <h2 id="haklar">10. Legal basis and your rights (GDPR and KVKK)</h2>
-<p>Backup, leagues and purchase verification are needed to provide the features you choose. Anonymous statistics rely on our legitimate interest in improving the app, and you can turn them off at any time. You have the right to access your data, ask for it to be corrected or deleted, and object to its processing. Data on your device is already in your hands. You can delete server data in the app or email us; we reply to emailed requests within 30 days. Anonymous events cannot be linked to a person, so they cannot be extracted per person. You can also contact the data protection authority in your country.</p>
+<p>Backup, leagues and purchase verification are needed to provide the features you choose. Anonymous statistics rely only on your explicit consent (section 5), which you can withdraw at any time. You have the right to access your data, ask for it to be corrected or deleted, and object to its processing. Data on your device is already in your hands. You can delete server data in the app or email us; we reply to emailed requests within 30 days. Anonymous events cannot be linked to a person, so they cannot be extracted per person. You can also contact the data protection authority in your country.</p>
 
 <h2 id="saklama">11. Retention</h2>
 <table>
@@ -131,7 +136,7 @@
   <tr><td>Block records</td><td>Until you unblock or either account is deleted.</td></tr>
   <tr><td>Abuse-limit records (ID, action type, time)</td><td>2 days (deleted at your next action) or until you delete your account.</td></tr>
   <tr><td>Marketing email (address, consent time, consent text version)</td><td>Until you withdraw consent or delete your server data.</td></tr>
-  <tr><td>Anonymous events (PostHog)</td><td>1 year; expired events are deleted in PostHog's regular clean-up. The installation ID is deleted from your device when you turn statistics off.</td></tr>
+  <tr><td>Anonymous events (PostHog)</td><td>Collected only with explicit consent. 1 year; expired events are deleted in PostHog's regular clean-up. The install ID is deleted from your device when you turn statistics off.</td></tr>
   <tr><td>Purchase records (Apple, RevenueCat)</td><td>Under Apple's and RevenueCat's policies.</td></tr>
   <tr><td>Crash and error reports (Sentry)</td><td>Up to 90 days.</td></tr>
 </table>
@@ -173,10 +178,10 @@
   <tr><td>Supabase</td><td><code>takma_ad_bildirimi</code></td><td><code>bildiren</code>, <code>hedef</code>, <code>takma_ad</code>, <code>neden</code>, <code>olusturma</code> (not readable by the app)</td></tr>
   <tr><td>Supabase</td><td><code>arkadaslik</code></td><td><code>isteyen</code>, <code>alan</code>, <code>durum</code>, <code>olusturma</code></td></tr>
   <tr><td>Supabase (not stored)</td><td><code>p_bugun</code></td><td>Today's date for friend streaks</td></tr>
-  <tr><td>PostHog</td><td><code>distinct_id</code>, <code>timestamp</code>, <code>app</code>, <code>$lib</code></td><td>Installation ID, event time, app tag, sender</td></tr>
+  <tr><td>PostHog</td><td><code>distinct_id</code>, <code>timestamp</code>, <code>app</code>, <code>ortam</code>, <code>$lib</code></td><td>Install ID, event time, app tag, environment (release / test), sender</td></tr>
   <tr><td>PostHog</td><td><code>$ip</code> (empty), <code>$geoip_disable</code>, <code>$process_person_profile</code> (off)</td><td>No IP, no location, no person profile</td></tr>
-  <tr><td>PostHog</td><td><code>lig_acildi</code>, <code>takma_ad_kaydedildi</code>, <code>arkadas_istegi_gonderildi</code>, <code>arkadas_istegi_kabul</code></td><td>Event names sent (only these)</td></tr>
-  <tr><td>PostHog</td><td><code>uye_sayisi</code>, <code>sonuc</code></td><td>Event details (only these)</td></tr>
+  <tr><td>PostHog</td><td>Event name (examples: <code>ders_bitti</code>, <code>ekran_goruldu</code>, <code>lig_acildi</code>)</td><td>The event types listed in section 5; names come from a fixed list in the app</td></tr>
+  <tr><td>PostHog</td><td>Event details (examples: <code>ders_id</code>, <code>sure_sn</code>, <code>sonuc</code>)</td><td>Only numbers, yes/no, fixed options or content/product IDs; details not on the list and free text are never sent</td></tr>
   <tr><td>RevenueCat</td><td><code>$RCAnonymousID</code>, IDFV (<code>X-Apple-Device-Identifier</code>)</td><td>Anonymous user ID, device identifier</td></tr>
   <tr><td>RevenueCat</td><td>Purchase history, App Store receipt, store country code, preferred languages, app and SDK version</td><td>Purchase verification</td></tr>
 </table>

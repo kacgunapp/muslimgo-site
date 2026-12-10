@@ -27,7 +27,7 @@
 <main>
 <p class="ust"><a href="gizlilik-en.html" lang="en">English</a> · <a href="kosullar-tr.html">Kullanım Koşulları</a></p>
 <h1>MuslimGo Gizlilik Politikası</h1>
-<p class="ust">Yürürlük tarihi: 29 Kasım 2026</p>
+<p class="ust">Yürürlük tarihi: 10 Aralık 2026</p>
 
 <h2 id="ozet">1. Özet</h2>
 <ul>
@@ -36,7 +36,7 @@
   <li>Reklam SDK'sı ve izleyici yok. Verini satmayız. Seni uygulamalar ve siteler arasında izlemeyiz; bu yüzden izleme izni (ATT) istemeyiz.</li>
   <li>İlerlemen ve ayarların cihazında durur.</li>
   <li>Lig ve Arkadaşlar için sunucu bağlantısı (Supabase, Avrupa Birliği) isteğe bağlıdır ve bu sürümde açıktır (Bölüm 4). Kapalı olduğu bir sürümde sunucuya hiçbir veri gitmez. Bu ekranları açarsan takma adın ve ilerleme yedeğin anonim bir hesapla gider; bu veriyi istediğin an silebilirsin (Bölüm 4).</li>
-  <li>Kimliksiz kullanım istatistiği (PostHog, Avrupa Birliği) yalnız Lig ve Arkadaşlar'daki birkaç işlemi sayar; bu yüzden sunucu bağlantısı kapalıyken hiçbir olay gönderilmez. Varsayılan olarak kapalıdır; Arkadaşlar → Gizlilik'ten açabilir ya da kapatabilirsin (Bölüm 5).</li>
+  <li>Kimliksiz kullanım istatistiği (PostHog, Avrupa Birliği) yalnız sen izin verirsen çalışır. İlk açılışta sorulur; "Şimdi değil" dersen hiçbir olay gönderilmez. Kararını Ayarlar → Gizlilik'ten istediğin zaman değiştirebilirsin (Bölüm 5).</li>
   <li>Uygulama içi satın alma açık olduğunda ödemeyi Apple işler. Satın almayı doğrulamak için RevenueCat kullanılır (Bölüm 6).</li>
 </ul>
 
@@ -49,7 +49,7 @@
   <li>Ses, titreşim ve azaltılmış hareket tercihleri; gördüğün kutlamalar.</li>
   <li>Can, oyun parası, seri dondurma ve çifte XP durumu; harf atölyesi ilerlemesi.</li>
   <li>Aile planı: yazdığın kişi adları (en çok 6 kişi), ortak hedef ve "bugün kim çalıştı" işaretleri. Bunlar ağa hiç çıkmaz; 56 günden eski işaretler silinir.</li>
-  <li>Teknik kayıtlar: planlanmış bildirimler, abonelik durumunun önbelleği, kimliksiz istatistik ayarın ve kurulum kimliğin, sunucu oturum belirtecin (yalnız Lig ya da Arkadaşlar'ı açtıysan).</li>
+  <li>Teknik kayıtlar: planlanmış bildirimler, abonelik durumunun önbelleği, istatistik için verdiğin karar, izin verdiysen kurulum kimliğin ve son açılış günün, sunucu oturum belirtecin (yalnız Lig ya da Arkadaşlar'ı açtıysan).</li>
 </ul>
 <p>Uygulamayı silince bu veriler de silinir. iPhone yedeklemen açıksa bu veriler Apple'ın cihaz yedeğine (iCloud ya da bilgisayar) dahil olabilir. O yedek Apple'ın ve senin kontrolündedir; biz göremeyiz.</p>
 
@@ -82,16 +82,21 @@
 <p><strong>Geri çekme ve silme:</strong> Ayarlar → Pazarlama e-postası → "Rızamı geri çek ve adresimi sil" adresini sunucudan siler. Bağlantı yoksa silme cihazında bekler ve bağlantı gelince uygulanır. "Sunucudaki verimi sil" de adresini siler. Bize yazarak da silinmesini isteyebilirsin.</p>
 
 <h2 id="istatistik">5. Kimliksiz kullanım istatistiği (PostHog)</h2>
-<p>Lig ve arkadaş özelliklerinin nasıl kullanıldığını anlamak için birkaç işlemin adsız sayımı gönderilir. Bu yalnız uygulama sürümünde PostHog bağlantısı etkinse çalışır; etkin değilse hiçbir olay gönderilmez ve aşağıdaki anahtar görünmez. Varsayılan olarak kapalıdır; sen açmadıkça hiçbir olay gönderilmez. Arkadaşlar → Gizlilik → "Kimliksiz kullanım istatistiği" anahtarıyla açabilir ya da kapatabilirsin. Kapatınca cihazındaki kurulum kimliği silinir ve yeni olay gönderilmez. Yeniden açarsan yeni bir kimlik üretilir.</p>
-<p>Olayların hepsi Lig ve Arkadaşlar'daki sunucu işlemlerinden sonra oluşur: lig tablosu yüklendiğinde, takma adın kaydedildiğinde, arkadaşlık isteği gönderildiğinde ya da kabul edildiğinde. Sunucu bağlantısı kapalıyken (Bölüm 4) hiçbir olay oluşmaz ve PostHog'a istek gitmez.</p>
-<p><strong>Ne gider:</strong></p>
+<p>MuslimGo'nun hangi ekranlarının ve özelliklerinin kullanıldığını anlamak ve uygulamayı buna göre geliştirmek için adsız sayımlar tutmak istiyoruz. MuslimGo dinî öğrenme uygulaması olduğundan bunu yalnız <strong>açık rızanla</strong> yaparız.</p>
+<p><strong>Nasıl sorulur:</strong> İlk kurulumda, tanışma adımlarının başında tek bir ekran çıkar. Ekranda neyin toplandığı ve neyin toplanmadığı yazar; "İzin ver" ve "Şimdi değil" düğmeleri aynı boyda, alt altadır ve hiçbiri önceden seçili değildir. Uygulamayı bu ekran eklenmeden önce kurduysan aynı ekran sana bir kez gösterilir. Seçim yapmadan kapatırsan izin vermemiş sayılırsın.</p>
+<p><strong>İzin vermezsen:</strong> Hiçbir olay gönderilmez, PostHog'a hiçbir istek gitmez, kurulum kimliği üretilmez. Uygulamanın hiçbir özelliği kısılmaz.</p>
+<p><strong>İzin vermeden önce:</strong> Rıza ekranından önceki tanışma adımları (kaç adım geçildiği, kaçının atlandığı, toplam süre) yalnız cihazında sayılır. İzin verirsen bu sayılar tek bir özet olayıyla gönderilir; vermezsen cihazından silinir.</p>
+<p><strong>İzin verirsen ne gider:</strong></p>
 <ul>
-  <li>Olayın adı ve zamanı. Gönderilen olaylar yalnız şunlardır: lig tablosunun açılması, takma adın kaydedilmesi, arkadaşlık isteğinin gönderilmesi, arkadaşlık isteğinin kabulü.</li>
-  <li>Rastgele bir kurulum kimliği. Hesabınla, cihaz kimliğinle ya da Supabase kimliğinle bağlanmaz.</li>
-  <li>Yalnız şu ayrıntılar: lig grubundaki kişi sayısı ve arkadaşlık isteğinin sonucu. Ders ilerlemen, XP'n ve cevapların gönderilmez.</li>
+  <li>Olayın adı ve zamanı. Olay türleri: uygulamanın açılması ve o gün etkin olunması; açılan ekranın adı (ekran adı sabit bir listeden gelir, içinde ders metni ya da senin yazdığın bir şey bulunmaz); tanışma adımları (adım adı, süre, ileri/geri/atla); ders, pratik ve oyunların başlaması ve bitmesi (ders kimliği, doğru/yanlış sayısı, süre); seri, seviye ve başarımlar; can, mağaza ve elmas işlemleri (ürün kimliği ve tutar); abonelik ekranının görülmesi ve satın alma adımları (plan kimliği ve sonuç); tanışmadaki bildirim izninin sonucu; lig ve arkadaş işlemlerinin sayısı.</li>
+  <li>Rastgele bir kurulum kimliği. Hesabınla, Apple kimliğinle, cihaz kimliğinle, Supabase ya da RevenueCat kimliğinle bağlanmaz.</li>
+  <li>Uygulama adı ve ortamı (yayın / test).</li>
 </ul>
-<p>Dinî metin, verdiğin cevaplar ve yazdığın metinler gönderilmez. Olaylara IP adresi eklenmez, konum çıkarımı kapalıdır ve kişi profili oluşturulmaz. Bağlantı sırasında IP adresin teknik olarak PostHog'a ulaşır; MuslimGo'nun PostHog projesinde IP anonimleştirme açık olduğundan olaylarla birlikte saklanmaz. Otomatik ekran yakalama, oturum kaydı ve dokunma takibi yoktur.</p>
-<p><strong>Nerede:</strong> PostHog'un Avrupa Birliği bulutu (Frankfurt). <strong>Ne kadar süre:</strong> 1 yıl (PostHog'un kullandığımız ücretsiz planındaki saklama süresi). PostHog süresi dolan olayları hemen değil, düzenli temizliklerinde siler. Olaylar bir kişiye bağlanamadığı için tek tek ayıklanamaz.</p>
+<p><strong>Ne gitmez:</strong> Adın, güvercinine verdiğin ad, takma adın, e-posta adresin, ülken, mezhebin, hedefin, yazdığın metinler, cevaplarının içeriği, okunan ayet ya da dua metni, konumun, kişilerin, reklam kimliğin (IDFA). Olaylara IP adresi eklenmez, IP'den konum çıkarımı kapalıdır ve kişi profili oluşturulmaz. Bağlantı sırasında IP adresin teknik olarak PostHog'a ulaşır; PostHog projesinde IP saklama kapalıdır.</p>
+<p><strong>Kullanmadıklarımız:</strong> Oturum kaydı (ekran kaydı) yok. Otomatik yakalama ve dokunma takibi yok. Reklam SDK'sı ve uygulamalar arası izleme yok; bu yüzden izleme izni (ATT) istenmez. Veriler reklam için kullanılmaz, satılmaz, kiralanmaz.</p>
+<p><strong>Rızayı geri alma:</strong> Ayarlar → Gizlilik → "Kimliksiz kullanım istatistiği" anahtarını kapat (aynı anahtar Arkadaşlar → Gizlilik'te de vardır). Kapattığın anda gönderim durur; cihazında bekleyen, henüz gönderilmemiş olaylar ve kurulum kimliği silinir. Yeniden açarsan yeni bir kimlik üretilir; eski sayımlarla bağlanmaz.</p>
+<p><strong>Nerede ve ne kadar süre:</strong> PostHog'un Avrupa Birliği bulutu (Frankfurt). Olaylar PostHog projesinin saklama süresi boyunca (ücretsiz planda 1 yıl) tutulur. Olaylar bir kişiye bağlanamadığı için tek tek ayıklanamaz; rızanı geri aldığında yeni veri oluşmaz.</p>
+<p><strong>Hukuki dayanak:</strong> Açık rızan (KVKK m. 5/1 ve m. 6; GDPR m. 6/1-a). Rıza vermemen ya da geri alman hizmeti etkilemez.</p>
 
 <h2 id="satin-alma">6. Satın almalar (Apple ve RevenueCat)</h2>
 <p>Uygulama içi satın almalar (abonelikler ve oyun parası paketleri) açık olduğunda geçerlidir. Bu politikanın yürürlük tarihinden itibaren App Store sürümünde satın almalar açıktır. Satın almaların kapalı olduğu sürümde RevenueCat hiç başlatılmaz ve ağ isteği yapılmaz.</p>
@@ -121,7 +126,7 @@
 <p>Supabase ve PostHog verisi Avrupa Birliği'nde işlenir. Satın almalar açıkken RevenueCat verisi, çökme raporları açıkken Sentry verisi Amerika Birleşik Devletleri'nde işlenir. Apple, ödemeyi kendi altyapısında işler.</p>
 
 <h2 id="haklar">10. Hukuki dayanak ve hakların (KVKK ve GDPR)</h2>
-<p>Yedek, lig ve satın alma doğrulaması, istediğin özelliği sunmak için gereklidir. Kimliksiz istatistik ise uygulamayı geliştirmeye yönelik meşru menfaatimize dayanır ve istediğin an kapatabilirsin. Verine erişme, düzeltilmesini ya da silinmesini isteme ve işlenmesine itiraz etme hakların vardır. Cihazındaki veri zaten sende. Sunucudaki veriyi uygulamadan silebilir ya da bize yazabilirsin; e-postayla gelen taleplere en geç 30 gün içinde yanıt veririz. Kimliksiz olaylar bir kişiye bağlanamadığı için kişiye göre çıkarılamaz. Ayrıca bulunduğun ülkenin veri koruma otoritesine başvurabilirsin.</p>
+<p>Yedek, lig ve satın alma doğrulaması, istediğin özelliği sunmak için gereklidir. Kimliksiz istatistik ise yalnız açık rızana dayanır (Bölüm 5); rızanı istediğin an geri alabilirsin. Verine erişme, düzeltilmesini ya da silinmesini isteme ve işlenmesine itiraz etme hakların vardır. Cihazındaki veri zaten sende. Sunucudaki veriyi uygulamadan silebilir ya da bize yazabilirsin; e-postayla gelen taleplere en geç 30 gün içinde yanıt veririz. Kimliksiz olaylar bir kişiye bağlanamadığı için kişiye göre çıkarılamaz. Ayrıca bulunduğun ülkenin veri koruma otoritesine başvurabilirsin.</p>
 
 <h2 id="saklama">11. Saklama süreleri</h2>
 <table>
@@ -131,7 +136,7 @@
   <tr><td>Engelleme kaydı</td><td>Engeli kaldırana ya da hesaplardan biri silinene kadar.</td></tr>
   <tr><td>Kötüye kullanım sınırı kaydı (kimlik, işlem türü, zaman)</td><td>2 gün (bir sonraki işleminde silinir) ya da hesabını silene kadar.</td></tr>
   <tr><td>Pazarlama e-postası (adres, rıza zamanı, rıza metni sürümü)</td><td>Rızanı geri çekene ya da sunucudaki verini silene kadar.</td></tr>
-  <tr><td>Kimliksiz olaylar (PostHog)</td><td>1 yıl; süresi dolan olaylar PostHog'un düzenli temizliğinde silinir. Kurulum kimliği, istatistiği kapatınca cihazdan silinir.</td></tr>
+  <tr><td>Kimliksiz olaylar (PostHog)</td><td>Yalnız açık rızayla toplanır. 1 yıl; süresi dolan olaylar PostHog'un düzenli temizliğinde silinir. Kurulum kimliği, istatistiği kapatınca cihazdan silinir.</td></tr>
   <tr><td>Satın alma kayıtları (Apple, RevenueCat)</td><td>Apple'ın ve RevenueCat'in politikalarına göre.</td></tr>
   <tr><td>Çökme ve hata raporları (Sentry)</td><td>En çok 90 gün.</td></tr>
 </table>
@@ -173,10 +178,10 @@
   <tr><td>Supabase</td><td><code>takma_ad_bildirimi</code></td><td><code>bildiren</code>, <code>hedef</code>, <code>takma_ad</code>, <code>neden</code>, <code>olusturma</code> (uygulama okuyamaz)</td></tr>
   <tr><td>Supabase</td><td><code>arkadaslik</code></td><td><code>isteyen</code>, <code>alan</code>, <code>durum</code>, <code>olusturma</code></td></tr>
   <tr><td>Supabase (saklanmaz)</td><td><code>p_bugun</code></td><td>Arkadaş serisi için o günün tarihi</td></tr>
-  <tr><td>PostHog</td><td><code>distinct_id</code>, <code>timestamp</code>, <code>app</code>, <code>$lib</code></td><td>Kurulum kimliği, olay zamanı, uygulama etiketi, gönderen</td></tr>
+  <tr><td>PostHog</td><td><code>distinct_id</code>, <code>timestamp</code>, <code>app</code>, <code>ortam</code>, <code>$lib</code></td><td>Kurulum kimliği, olay zamanı, uygulama etiketi, ortam (yayın / test), gönderen</td></tr>
   <tr><td>PostHog</td><td><code>$ip</code> (boş), <code>$geoip_disable</code>, <code>$process_person_profile</code> (kapalı)</td><td>IP yok, konum yok, kişi profili yok</td></tr>
-  <tr><td>PostHog</td><td><code>lig_acildi</code>, <code>takma_ad_kaydedildi</code>, <code>arkadas_istegi_gonderildi</code>, <code>arkadas_istegi_kabul</code></td><td>Gönderilen olay adları (yalnız bunlar)</td></tr>
-  <tr><td>PostHog</td><td><code>uye_sayisi</code>, <code>sonuc</code></td><td>Olay ayrıntıları (yalnız bunlar)</td></tr>
+  <tr><td>PostHog</td><td>Olay adı (örnek: <code>ders_bitti</code>, <code>ekran_goruldu</code>, <code>lig_acildi</code>)</td><td>Bölüm 5'te sayılan olay türleri; adlar uygulamadaki sabit bir listeden gelir</td></tr>
+  <tr><td>PostHog</td><td>Olay ayrıntıları (örnek: <code>ders_id</code>, <code>sure_sn</code>, <code>sonuc</code>)</td><td>Yalnız sayı, evet/hayır, sabit seçenek ya da içerik/ürün kimliği; listede olmayan ayrıntı ve serbest metin gönderilmez</td></tr>
   <tr><td>RevenueCat</td><td><code>$RCAnonymousID</code>, IDFV (<code>X-Apple-Device-Identifier</code>)</td><td>Anonim kullanıcı kimliği, cihaz kimliği</td></tr>
   <tr><td>RevenueCat</td><td>Satın alma geçmişi, App Store makbuzu, mağaza ülke kodu, tercih edilen diller, uygulama ve SDK sürümü</td><td>Satın almayı doğrulamak</td></tr>
 </table>
