@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://kacgunapp.github.io/muslimgo-site/</loc>
+    <lastmod>2026-11-13T15:47:36+03:00</lastmod>
+  </url>
+  <url>
+    <loc>https://kacgunapp.github.io/muslimgo-site/gizlilik-tr.html</loc>
+    <lastmod>2026-12-10T17:52:05+03:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://kacgunapp.github.io/muslimgo-site/gizlilik-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kacgunapp.github.io/muslimgo-site/gizlilik-en.html"/>
+  </url>
+  <url>
+    <loc>https://kacgunapp.github.io/muslimgo-site/gizlilik-en.html</loc>
+    <lastmod>2026-12-10T17:52:05+03:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://kacgunapp.github.io/muslimgo-site/gizlilik-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kacgunapp.github.io/muslimgo-site/gizlilik-en.html"/>
+  </url>
+  <url>
+    <loc>https://kacgunapp.github.io/muslimgo-site/kosullar-tr.html</loc>
+    <lastmod>2026-11-29T18:02:30+03:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://kacgunapp.github.io/muslimgo-site/kosullar-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kacgunapp.github.io/muslimgo-site/kosullar-en.html"/>
+  </url>
+  <url>
+    <loc>https://kacgunapp.github.io/muslimgo-site/kosullar-en.html</loc>
+    <lastmod>2026-11-29T18:02:30+03:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://kacgunapp.github.io/muslimgo-site/kosullar-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kacgunapp.github.io/muslimgo-site/kosullar-en.html"/>
+  </url>
+</urlset>
